@@ -36,3 +36,25 @@ This evaluation is valid for our v1.0 Dockerfile.
 ## Time Consumption
 
 ![Time Consumption](https://github.com/MGI-EU/Docker_Image_of_ATOPlex_Pipeline/blob/main/assets/TimeConsumption.png)
+
+### Detailed time evaluation
+
+samples used in the evaluation:
+
+```Text
+Sample1_1 14635996
+Sample1_2 14635996
+Sample2_1 13068500
+Sample2_2 13068500
+Sample3_1 18369280
+Sample3_2 18369280
+Sample4_1 26464592
+Sample4_2 26464592
+Sample5_1 39533092
+Sample5_2 39533092
+```
+
+- In "8 sample" , we use the duplicate of the 4 samples.  
+- 1 sample double size is Sample5, which is an concatenation of sample2 and sample4 
+
+![TimeConsumptionEvaluation](https://github.com/MGI-EU/Docker_Image_of_ATOPlex_Pipeline/blob/main/assets/TimeConsumptionEvaluation.png)
