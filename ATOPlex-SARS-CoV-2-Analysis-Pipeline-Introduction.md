@@ -56,5 +56,6 @@ Sample5_2 39533092
 
 - In "8 sample" , we use the duplicate of the 4 samples.  
 - 1 sample double size is Sample5, which is an concatenation of sample2 and sample4 
+- All the tests have been provided with required memory and threads resource (3GB mem, 3 threads for each sample), users can use these information to estimate the time-consumption before analysis.
 
 ![TimeConsumptionEvaluation](https://github.com/MGI-EU/Docker_Image_of_ATOPlex_Pipeline/blob/main/assets/TimeConsumptionEvaluation.png)
